@@ -1,0 +1,40 @@
+- !<AssetImportMetadata/12f2ad00-5bb9-4b39-b1aa-bafcab620c09>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> ce23d508-db31-4ae6-8184-8a40e79e7024
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> ce23d508-db31-4ae6-8184-8a40e79e7024
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    JavaScriptAsset: !<own> 1575434a-8522-4ea1-8af9-bf5cb1e9501d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+  ExtraData:
+    {}
+- !<ScriptAssetData/1575434a-8522-4ea1-8af9-bf5cb1e9501d>
+  SvgIcon: ""
+  Description: ""
+  InternalVersion: 1
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: e02a1062-c278-4f6a-af54-21c3b0b59da0
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    debug: false
+    vUIController: false
+  ScriptTypesHidden:
+    {}
+  DefaultScriptInputs:
+    - debug: false
+      vUIController: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000

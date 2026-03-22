@@ -1,0 +1,23 @@
+- !<AssetImportMetadata/a421a825-fe21-414d-b4fc-73728b7c9cf4>
+  ImportedAssetIds:
+    .hidden/Panel Default: !<reference> 7538fddb-2899-44e6-b1c9-44515bb2cd4a
+    Materials/Panel Default: !<reference> e0d6109a-1e47-40a8-a005-3106139d56e7
+    Materials/Panel Default|Panel Default|GraphPassInfo: !<reference> 27033901-d2bd-4505-8b10-d7548a615d46
+    Modules/DestructionHelper_120: !<reference> dc00c062-71fb-4d16-85ae-42e6db492e83
+    Modules/EventModule_100: !<reference> 28626890-be26-4a25-beee-3dc32656e968
+    Modules/UIWidgetsModule_120: !<reference> f0b1b22e-b7b0-4ed0-9140-641ce6dc18f3
+    Scripts/UI Panel/UI Panel: !<reference> 6400aaf5-c18b-4774-9577-5450b7eb8d41
+    Textures/Panel_10X: !<reference> d4271844-0bd6-4486-b6ab-35dab5cdc880
+  ImporterName: LensCoreImporter
+  PrimaryAsset: !<reference> 6400aaf5-c18b-4774-9577-5450b7eb8d41
+  PackageType: LegacyPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<LensCoreImporterSettings>
+    PersistentIdGenerationAlgorithm: DescriptorBased
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+  ExtraData:
+    {}

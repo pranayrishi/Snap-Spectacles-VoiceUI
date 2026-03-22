@@ -1,0 +1,41 @@
+- !<AssetImportMetadata/e7e68165-1a82-4ae4-8700-91a3120ef99b>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> db7d7408-9b5a-487c-9165-4d881ffdfca1
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> db7d7408-9b5a-487c-9165-4d881ffdfca1
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    JavaScriptAsset: !<own> 3ed5fe99-fb8e-4c62-aff4-854893b03376
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+  ExtraData:
+    {}
+- !<ScriptAssetData/3ed5fe99-fb8e-4c62-aff4-854893b03376>
+  SvgIcon: ""
+  Description: ""
+  InternalVersion: 1
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 66aad8a0-b596-45a3-bd57-41415251c1ac
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    UIDiscretePicker: false
+    objectsParent: false
+  ScriptTypesHidden:
+    {}
+  DefaultScriptInputs:
+    - objectsParent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      uiDiscretePicker: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      UIDiscretePicker: !<reference.Component> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
